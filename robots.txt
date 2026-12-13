@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://barbearia-verona.vercel.app/sitemap.xml
