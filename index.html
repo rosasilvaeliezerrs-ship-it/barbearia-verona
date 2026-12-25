@@ -116,7 +116,7 @@ section{padding:96px 0}
 .tab{min-height:44px;padding:10px 22px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font-family:var(--sans);font-weight:700;font-size:.9rem;cursor:pointer;transition:.2s}
 .tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#171204}
 .menu{display:grid;grid-template-columns:1fr 1fr;gap:8px 64px}
-.item{display:flex;align-items:baseline;gap:14px;padding:20px 4px;border-bottom:1px solid rgba(201,162,75,.14)}
+a.item{text-decoration:none;color:inherit;cursor:pointer}a.item:hover{background:rgba(201,162,75,.06)}.item{display:flex;align-items:baseline;gap:14px;padding:20px 4px;border-bottom:1px solid rgba(201,162,75,.14)}
 .item .info{flex:1}
 .item h3{font-family:var(--sans);font-size:1.05rem;font-weight:800;letter-spacing:0}
 .item p{color:var(--dim);font-size:.88rem;margin-top:3px;max-width:42ch}
@@ -340,7 +340,7 @@ footer a:hover{color:var(--gold2)}
       <div class="sec-head">
         <p class="eyebrow">Serviços e preços</p>
         <h2>Escolha o seu ritual</h2>
-        <p>Valores claros, sem surpresa. Agende online e chegue na sua hora.</p>
+        <p>Valores claros, sem surpresa. Toque num ritual pra chamar no WhatsApp já com o serviço escolhido — ou agende online e chegue na sua hora.</p>
       </div>
       <div class="tabs" role="tablist" aria-label="Categorias de serviços">
         <button class="tab" role="tab" aria-selected="true" data-cat="todos">Todos</button>
@@ -349,17 +349,17 @@ footer a:hover{color:var(--gold2)}
         <button class="tab" role="tab" aria-selected="false" data-cat="tratamento">Tratamentos</button>
       </div>
       <div class="menu" id="menu">
-        <div class="item" data-cat="corte"><div class="info"><h3>Corte de Cabelo</h3><p>Degradê, social ou clássico, com acabamento na navalha.</p></div><span class="leader"></span><span class="val">R$ 45</span></div>
-        <div class="item" data-cat="corte"><div class="info"><h3>Corte Visagismo<span class="tag">Assinatura</span></h3><p>Leitura do rosto e desenho do corte sob medida para você.</p></div><span class="leader"></span><span class="val">R$ 100</span></div>
-        <div class="item" data-cat="corte"><div class="info"><h3>Barba com Toalha Quente</h3><p>Ritual completo: toalha quente, navalha e finalização.</p></div><span class="leader"></span><span class="val">R$ 45</span></div>
-        <div class="item" data-cat="corte"><div class="info"><h3>Sobrancelha</h3><p>Limpeza e alinhamento, sem marcar demais.</p></div><span class="leader"></span><span class="val">R$ 20</span></div>
-        <div class="item" data-cat="combo"><div class="info"><h3>Corte + Barba</h3><p>O clássico completo, cabelo e barba alinhados.</p></div><span class="leader"></span><span class="val">R$ 80</span></div>
-        <div class="item" data-cat="combo"><div class="info"><h3>Corte + Barba Visagismo<span class="tag line">Destaque</span></h3><p>Leitura do rosto aplicada ao corte e ao desenho da barba.</p></div><span class="leader"></span><span class="val">R$ 120</span></div>
-        <div class="item" data-cat="combo"><div class="info"><h3>Corte + Barba + Sobrancelha</h3><p>Rosto completo, pronto para a semana.</p></div><span class="leader"></span><span class="val">R$ 100</span></div>
-        <div class="item" data-cat="combo"><div class="info"><h3>Combo Premium</h3><p>A experiência completa da Verona, sem pressa.</p></div><span class="leader"></span><span class="val">R$ 140</span></div>
-        <div class="item" data-cat="tratamento"><div class="info"><h3>Alisamento Americano</h3><p>Redução de volume com caimento natural.</p></div><span class="leader"></span><span class="val">R$ 100</span></div>
-        <div class="item" data-cat="tratamento"><div class="info"><h3>Desondulação</h3><p>Para cabelo ondulado ou cacheado ficar no lugar.</p></div><span class="leader"></span><span class="val">R$ 200</span></div>
-        <div class="item" data-cat="tratamento"><div class="info"><h3>Pigmentação</h3><p>Cobertura de falhas e reforço do desenho, com naturalidade.</p></div><span class="leader"></span><span class="val">R$ 50</span></div>
+        <a class="item" data-cat="corte" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Corte%20de%20Cabelo" target="_blank" rel="noopener" aria-label="Agendar Corte de Cabelo pelo WhatsApp"><div class="info"><h3>Corte de Cabelo</h3><p>Degradê, social ou clássico, com acabamento na navalha.</p></div><span class="leader"></span><span class="val">R$ 45</span></a>
+        <a class="item" data-cat="corte" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Corte%20Visagismo" target="_blank" rel="noopener" aria-label="Agendar Corte Visagismo pelo WhatsApp"><div class="info"><h3>Corte Visagismo<span class="tag">Assinatura</span></h3><p>Leitura do rosto e desenho do corte sob medida para você.</p></div><span class="leader"></span><span class="val">R$ 100</span></a>
+        <a class="item" data-cat="corte" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Barba%20com%20Toalha%20Quente" target="_blank" rel="noopener" aria-label="Agendar Barba com Toalha Quente pelo WhatsApp"><div class="info"><h3>Barba com Toalha Quente</h3><p>Ritual completo: toalha quente, navalha e finalização.</p></div><span class="leader"></span><span class="val">R$ 45</span></a>
+        <a class="item" data-cat="corte" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Sobrancelha" target="_blank" rel="noopener" aria-label="Agendar Sobrancelha pelo WhatsApp"><div class="info"><h3>Sobrancelha</h3><p>Limpeza e alinhamento, sem marcar demais.</p></div><span class="leader"></span><span class="val">R$ 20</span></a>
+        <a class="item" data-cat="combo" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Corte%20%2B%20Barba" target="_blank" rel="noopener" aria-label="Agendar Corte + Barba pelo WhatsApp"><div class="info"><h3>Corte + Barba</h3><p>O clássico completo, cabelo e barba alinhados.</p></div><span class="leader"></span><span class="val">R$ 80</span></a>
+        <a class="item" data-cat="combo" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Corte%20%2B%20Barba%20Visagismo" target="_blank" rel="noopener" aria-label="Agendar Corte + Barba Visagismo pelo WhatsApp"><div class="info"><h3>Corte + Barba Visagismo<span class="tag line">Destaque</span></h3><p>Leitura do rosto aplicada ao corte e ao desenho da barba.</p></div><span class="leader"></span><span class="val">R$ 120</span></a>
+        <a class="item" data-cat="combo" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Corte%20%2B%20Barba%20%2B%20Sobrancelha" target="_blank" rel="noopener" aria-label="Agendar Corte + Barba + Sobrancelha pelo WhatsApp"><div class="info"><h3>Corte + Barba + Sobrancelha</h3><p>Rosto completo, pronto para a semana.</p></div><span class="leader"></span><span class="val">R$ 100</span></a>
+        <a class="item" data-cat="combo" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Combo%20Premium" target="_blank" rel="noopener" aria-label="Agendar Combo Premium pelo WhatsApp"><div class="info"><h3>Combo Premium</h3><p>A experiência completa da Verona, sem pressa.</p></div><span class="leader"></span><span class="val">R$ 140</span></a>
+        <a class="item" data-cat="tratamento" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Alisamento%20Americano" target="_blank" rel="noopener" aria-label="Agendar Alisamento Americano pelo WhatsApp"><div class="info"><h3>Alisamento Americano</h3><p>Redução de volume com caimento natural.</p></div><span class="leader"></span><span class="val">R$ 100</span></a>
+        <a class="item" data-cat="tratamento" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Desondula%C3%A7%C3%A3o" target="_blank" rel="noopener" aria-label="Agendar Desondulação pelo WhatsApp"><div class="info"><h3>Desondulação</h3><p>Para cabelo ondulado ou cacheado ficar no lugar.</p></div><span class="leader"></span><span class="val">R$ 200</span></a>
+        <a class="item" data-cat="tratamento" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20agendar%3A%20Pigmenta%C3%A7%C3%A3o" target="_blank" rel="noopener" aria-label="Agendar Pigmentação pelo WhatsApp"><div class="info"><h3>Pigmentação</h3><p>Cobertura de falhas e reforço do desenho, com naturalidade.</p></div><span class="leader"></span><span class="val">R$ 50</span></a>
       </div>
       <div class="pack">
         <div>
@@ -424,7 +424,7 @@ footer a:hover{color:var(--gold2)}
         <p class="addr">Rod. Tertuliano Brito Xavier, 664<br>Canasvieiras — Florianópolis/SC<br>CEP 88054-600</p>
         <div class="loc-links">
           <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+Verona+Rod.+Tertuliano+Brito+Xavier+664+Canasvieiras+Florian%C3%B3polis" target="_blank" rel="noopener">Como chegar</a>
-          <a class="btn btn-ghost" href="https://wa.me/5548996348164" target="_blank" rel="noopener">WhatsApp (48) 99634-8164</a>
+          <a class="btn btn-ghost" href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Barbearia%20Verona%20e%20quero%20atendimento." target="_blank" rel="noopener">WhatsApp (48) 99634-8164</a>
           <a class="btn btn-ghost" href="https://www.instagram.com/barbearia.verona/" target="_blank" rel="noopener">@barbearia.verona</a>
         </div>
       </div>
@@ -461,7 +461,7 @@ footer a:hover{color:var(--gold2)}
     <p>Rod. Tertuliano Brito Xavier, 664 — Canasvieiras, Florianópolis/SC</p>
     <p>
       <a href="https://sites.appbarber.com.br/agendamento/barbeariaverona-yl2l" target="_blank" rel="noopener">Agendar</a> ·
-      <a href="https://wa.me/5548996348164" target="_blank" rel="noopener">WhatsApp</a> ·
+      <a href="https://wa.me/5548996348164?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Barbearia%20Verona%20e%20quero%20atendimento." target="_blank" rel="noopener">WhatsApp</a> ·
       <a href="https://www.instagram.com/barbearia.verona/" target="_blank" rel="noopener">Instagram</a>
     </p>
   </div>
